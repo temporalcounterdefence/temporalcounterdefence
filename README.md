@@ -5,5 +5,7 @@
 <p align="center"> But, what is multibranch? It's one of our forefront gimmicks! Upon embarking on your enlistment journey, you are able to choose from two units, and then from three branches — giving you six possible combinations and ranking systems!</p>
 <p align="center">Alongside incorporating many 'forgotten' features of regiments, we aim to incorporate a lot of our time into building a community unlike anything you've ever seen before! Keep your hopes up, because we aspire to meet them, and soar beyond expectations!</p>
 
+<img width="2897" height="1057" alt="image" src="https://github.com/user-attachments/assets/5b9c5ea1-557d-442a-b35f-3e3d732d086a" />
+
 <p align="center">The regiment community has grown and changed over the years — and it has changed the lives of many. This regiment was founded, not only as a passion project, but also as a love-letter dedicated to this community and as a tribute to celebrate the growth of the community.</p>
 <p align="center">We hope to see you soon!</p>
