@@ -2,7 +2,7 @@
 > **At the moment, we are not open, therefor not open to inviting people to our server.** We do not have a waitlist server, but if you would like to be personally contacted upon opening, you can message **@flickaflies** on Discord.
 
 > [!NOTE] 
-> **We're looking for members of staff! The application is the Google Forms link on the right.**
+> **We're looking for members of staff! The application is the Google Forms link on the left.**
 
 <p align="center">We are a complex multibranch regiment, taking inspiration from the 'golden era' of the regiment community, circa 2020-2022.</p>
 <p align="center"> But, what is multibranch? It's one of our forefront gimmicks! Upon embarking on your enlistment journey, you are able to choose from two units, and then from three branches — giving you six possible combinations and ranking systems!</p>
