@@ -1,5 +1,5 @@
 > [!NOTE] 
-> **At the moment, we are not open, therefor not open to inviting people to our server.** We do not have a waitlist server, but if you would like to be personally contacted upon opening, you can message **@flickaflies** on Discord.
+> **We are open, but we are currently taking it slow.** We wont be sharing our invite publicly just yet, so if you wish to be recruited, you can contact **@flickaflies** on Discord, or speak to one of our friendly members on PonyTown.
 
 <p align="center">We are a complex multibranch regiment, taking inspiration from the 'golden era' of the regiment community, circa 2020-2022.</p>
 <p align="center"> But, what is multibranch? It's one of our forefront gimmicks! Upon embarking on your enlistment journey, you are able to choose from two units, and then from three branches — giving you six possible combinations and ranking systems!</p>
